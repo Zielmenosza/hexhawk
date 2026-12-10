@@ -1,0 +1,371 @@
+{
+  "repository": "Zielmenosza/hexhawk",
+  "baseline_commit": "a1f4671ce703e25043be1cdaf4af4b268c1671d4",
+  "captured_utc": "2026-12-10T19:04:30.452253+00:00",
+  "scope": "Snapshot of open GitHub Dependabot alerts, not an exhaustive security audit.",
+  "alerts": [
+    {
+      "ecosystem": "rust",
+      "first_patched": {
+        "identifier": "0.20.0"
+      },
+      "ghsa": "GHSA-wrw7-89jp-8q8g",
+      "manifest": "Cargo.lock",
+      "number": 54,
+      "package": "glib",
+      "vulnerable_range": ">= 0.15.0, < 0.20.0"
+    },
+    {
+      "ecosystem": "rust",
+      "first_patched": {
+        "identifier": "9.0.5"
+      },
+      "ghsa": "GHSA-m665-v7pm-7grj",
+      "manifest": "Cargo.lock",
+      "number": 141,
+      "package": "zip",
+      "vulnerable_range": "<= 9.0.4"
+    },
+    {
+      "ecosystem": "rust",
+      "first_patched": {
+        "identifier": "9.0.0"
+      },
+      "ghsa": "GHSA-hjqx-j4rw-g7xv",
+      "manifest": "Cargo.lock",
+      "number": 142,
+      "package": "zip",
+      "vulnerable_range": ">= 7.2.0, < 9.0.0"
+    },
+    {
+      "ecosystem": "rust",
+      "first_patched": {
+        "identifier": "9.0.0"
+      },
+      "ghsa": "GHSA-9hj8-73fh-9963",
+      "manifest": "Cargo.lock",
+      "number": 143,
+      "package": "zip",
+      "vulnerable_range": ">= 5.1.0, < 9.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "6.4.5"
+      },
+      "ghsa": "GHSA-8g5g-mxqh-grgj",
+      "manifest": "HexHawk/package.json",
+      "number": 144,
+      "package": "vite",
+      "vulnerable_range": "= 6.4.4"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "6.4.5"
+      },
+      "ghsa": "GHSA-8g5g-mxqh-grgj",
+      "manifest": "yarn.lock",
+      "number": 145,
+      "package": "vite",
+      "vulnerable_range": "= 6.4.4"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "6.4.5"
+      },
+      "ghsa": "GHSA-8g5g-mxqh-grgj",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 146,
+      "package": "vite",
+      "vulnerable_range": "= 6.4.4"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "6.4.5"
+      },
+      "ghsa": "GHSA-8g5g-mxqh-grgj",
+      "manifest": "AetherframeGuard/package.json",
+      "number": 147,
+      "package": "vite",
+      "vulnerable_range": "= 6.4.4"
+    },
+    {
+      "ecosystem": "rust",
+      "first_patched": {
+        "identifier": "9.0.0"
+      },
+      "ghsa": "GHSA-q7v9-x93c-xqv3",
+      "manifest": "Cargo.lock",
+      "number": 148,
+      "package": "zip",
+      "vulnerable_range": ">= 1.3.0, < 9.0.0"
+    },
+    {
+      "ecosystem": "rust",
+      "first_patched": {
+        "identifier": "9.0.0"
+      },
+      "ghsa": "GHSA-8hxf-qr8p-62x4",
+      "manifest": "Cargo.lock",
+      "number": 149,
+      "package": "zip",
+      "vulnerable_range": ">= 0.6.0, < 9.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "14.0.6"
+      },
+      "ghsa": "GHSA-qxr8-q827-836c",
+      "manifest": "yarn.lock",
+      "number": 150,
+      "package": "glob",
+      "vulnerable_range": ">= 13.0.5, <= 14.0.5"
+    },
+    {
+      "ecosystem": "rust",
+      "first_patched": {
+        "identifier": "0.18.3"
+      },
+      "ghsa": "GHSA-8wcq-xq25-7fhm",
+      "manifest": "Cargo.lock",
+      "number": 151,
+      "package": "cookie",
+      "vulnerable_range": ">= 0.14.0, < 0.18.3"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-25mm-r35j-6hgm",
+      "manifest": "yarn.lock",
+      "number": 152,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.22, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-25mm-r35j-6hgm",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 153,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.22, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-98v3-7xjr-fg83",
+      "manifest": "yarn.lock",
+      "number": 154,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.22, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-98v3-7xjr-fg83",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 155,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.22, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-6wwr-g865-f46r",
+      "manifest": "yarn.lock",
+      "number": 156,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.22, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-6wwr-g865-f46r",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 157,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.22, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-72fp-85cc-g945",
+      "manifest": "yarn.lock",
+      "number": 158,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.22, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-72fp-85cc-g945",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 159,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.22, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-4pf9-5fpx-xmr6",
+      "manifest": "yarn.lock",
+      "number": 160,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.5, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-4pf9-5fpx-xmr6",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 161,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.5, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-3wwj-8j6r-q339",
+      "manifest": "yarn.lock",
+      "number": 162,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.5, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-3wwj-8j6r-q339",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 163,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.5, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-jmj2-9c5q-vw73",
+      "manifest": "yarn.lock",
+      "number": 164,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.5, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-jmj2-9c5q-vw73",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 165,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.5, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-rgjp-p5j7-w36x",
+      "manifest": "yarn.lock",
+      "number": 166,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.0, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-rgjp-p5j7-w36x",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 167,
+      "package": "tar",
+      "vulnerable_range": ">= 7.5.0, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "7.5.24"
+      },
+      "ghsa": "GHSA-ph3c-p786-j4rp",
+      "manifest": "yarn.lock",
+      "number": 168,
+      "package": "tar",
+      "vulnerable_range": ">= 7.0.0, < 7.5.24"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "7.5.24"
+      },
+      "ghsa": "GHSA-ph3c-p786-j4rp",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 169,
+      "package": "tar",
+      "vulnerable_range": ">= 7.0.0, < 7.5.24"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-p96f-8xj2-g85p",
+      "manifest": "yarn.lock",
+      "number": 170,
+      "package": "tar",
+      "vulnerable_range": ">= 7.0.0, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.0.0"
+      },
+      "ghsa": "GHSA-p96f-8xj2-g85p",
+      "manifest": "AetherframeGuard/yarn.lock",
+      "number": 171,
+      "package": "tar",
+      "vulnerable_range": ">= 7.0.0, < 8.0.0"
+    },
+    {
+      "ecosystem": "npm",
+      "first_patched": {
+        "identifier": "8.23.0"
+      },
+      "ghsa": "GHSA-37g9-w4hg-h9qr",
+      "manifest": "yarn.lock",
+      "number": 172,
+      "package": "ws",
+      "vulnerable_range": ">= 8.0.0, < 8.23.0"
+    }
+  ]
+}

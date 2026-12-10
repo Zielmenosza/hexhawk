@@ -37,6 +37,22 @@ jobs:
       - name: Bounded filesystem regression tests
         run: node --test scripts/release/bounded-file.test.mjs scripts/release/locked-package.test.mjs
 
+      - name: Set up Python for security regressions
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.14'
+
+      - name: Locked dependency security regressions
+        run: |
+          python scripts/release/test_dependency_security.py -v
+          python scripts/release/test_sdk_permissions.py -v
+
+      - name: Verify standalone AetherFrameGuard lock and frontend
+        working-directory: AetherframeGuard
+        run: |
+          yarn install --immutable
+          yarn build
+
       - name: Run engine tests
         run: yarn workspace hexhawk-ui exec vitest run --reporter=verbose
         env:

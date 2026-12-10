@@ -7,10 +7,10 @@ build = "build.rs"
 default-run = "hexhawk-backend"
 
 [build-dependencies]
-tauri-build = { version = "2.5.3", features = [] }
+tauri-build = { version = "2.8.0", features = [] }
 
 [dependencies]
-tauri = { version = "2.11.1", features = [] }
+tauri = { version = "2.13.0", features = [] }
 tauri-plugin-dialog = "2"
 tauri-plugin-stronghold = "2"
 iota_stronghold = "2"
@@ -54,7 +54,7 @@ trial = []
 nix = { version = "0.29", features = ["ptrace", "process", "signal"] }
 
 [target.'cfg(target_os = "linux")'.dev-dependencies]
-glib = "0.18.5"
+glib = "0.22.11"
 
 [target.'cfg(target_os = "macos")'.dependencies]
 libc = "0.2"

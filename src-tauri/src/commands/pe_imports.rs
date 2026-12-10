@@ -619,7 +619,7 @@ pub fn parse_pe_extras(data: &[u8]) -> PeResult<PeExtras> {
     if let Some((rva, size)) = pe.directory(2)? {
         let tree = pe.at(rva, size as usize)?;
         let root = resource_directory(tree, 0, &mut b)?;
-        for t in root.chunks_exact(8) {
+        for t in root.as_chunks::<8>().0 {
             b.step()?;
             let kind = u32_at(t, 0)?;
             resource_name(tree, kind, &mut b)?;
@@ -629,7 +629,7 @@ pub fn parse_pe_extras(data: &[u8]) -> PeResult<PeExtras> {
                 return Err(malformed());
             }
             let ids = resource_directory(tree, (ptr & 0x7fff_ffff) as usize, &mut b)?;
-            for id in ids.chunks_exact(8) {
+            for id in ids.as_chunks::<8>().0 {
                 b.step()?;
                 let id_value = u32_at(id, 0)?;
                 resource_name(tree, id_value, &mut b)?;
@@ -638,7 +638,7 @@ pub fn parse_pe_extras(data: &[u8]) -> PeResult<PeExtras> {
                     return Err(malformed());
                 }
                 let languages = resource_directory(tree, (ptr & 0x7fff_ffff) as usize, &mut b)?;
-                for lang in languages.chunks_exact(8) {
+                for lang in languages.as_chunks::<8>().0 {
                     b.step()?;
                     resource_name(tree, u32_at(lang, 0)?, &mut b)?;
                     let ptr = u32_at(lang, 4)?;
