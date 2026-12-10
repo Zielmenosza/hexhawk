@@ -37,7 +37,8 @@ flate2 = "1"
 cfb = "0.10"
 zip = { version = "9.0.5", default-features = false, features = ["deflate"] }
 walkdir = "2"
-rfd = "0.14"
+# Share the existing Tauri dialog GTK backend instead of a second portal stack.
+rfd = { version = "0.18", default-features = false, features = ["gtk3"] }
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 regex = "1"
 keyring = "3"
